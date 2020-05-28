@@ -1,6 +1,6 @@
-# Building
+# Building  
 
-Requirements:
+Requirements:  
 CMake 3.13  
 C++20 compatible compiler  
 Qt 5.14  
