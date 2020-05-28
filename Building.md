@@ -5,6 +5,7 @@ CMake 3.13
 C++20 compatible compiler  
 Qt 5.14  
 Boost 1.70.0  
+[spdlog](https://github.com/gabime/spdlog)  
 [libtorrent 1.2.2](https://github.com/arvidn/libtorrent)  
 [cpp-httplib](https://github.com/yhirose/cpp-httplib)  
 
