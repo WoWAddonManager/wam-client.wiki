@@ -25,15 +25,13 @@ C:\path\to\Qt\5.14.0\msvc2017_64\bin\windeployqt.exe wam.exe
 
 ## Linux
 
-### Packages
-
-**Arch Linux**  
+#### Arch 
 `sudo pacman -S openssl libtorrent cmake gcc qt-base make boost`  
 Use your favorite AUR helper to get `libiconv` or install with makepkg
 
-**Ubuntu**
+#### Ubuntu
 
-  #### Setup
+  ##### Setup
 
   ```sh
   sudo add-apt-repository ppa:mhier/libboost-latest
@@ -42,7 +40,7 @@ Use your favorite AUR helper to get `libiconv` or install with makepkg
   sudo apt-get install libboost1.70-dev build-essential qt5-default libspdlog-dev
   ```
 
-  #### Install newer CMake
+  ##### Install newer CMake
 
   ```sh
   wget https://github.com/Kitware/CMake/releases/download/v3.17.0-rc3/cmake-3.17.0-rc3-Linux-x86_64.sh
@@ -50,7 +48,7 @@ Use your favorite AUR helper to get `libiconv` or install with makepkg
   sudo ./cmake-3.17.0-rc3-Linux-x86_64.sh --skip-license
   ```
 
-  #### Build and install newer libtorrent
+  ##### Build and install newer libtorrent
 
   ```sh
   git clone https://github.com/arvidn/libtorrent.git
@@ -61,7 +59,7 @@ Use your favorite AUR helper to get `libiconv` or install with makepkg
   make -j$(nproc)
   sudo make install
   ```
-
+### Building
   ```sh
   mkdir build
   cd build
